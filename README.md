@@ -48,29 +48,39 @@ Estou em busca da minha primeira vaga como desenvolvedora júnior, onde possa cr
 
 ## Projetos
 
+### 📱 [App Personal](https://github.com/manuumaiadev/app-personal)
+App mobile para personal trainers gerenciarem alunos, fichas de treino e
+acompanhamento de evolução. Desenvolvido com React Native (Expo) e Firebase.
+
 ### 💼 [Portfólio Pessoal](https://github.com/manuumaiadev/portfolio)
-Portfólio profissional desenvolvido do zero com React + Vite e CSS puro. Apresenta projetos reais, habilidades técnicas e processo de trabalho, com typing animation, parallax, carrossel de depoimentos e FAQ animado.
+Portfólio profissional desenvolvido do zero com React e Vite, sem UI kits.
+Apresenta projetos reais, habilidades técnicas e processo de trabalho, com
+typing animation, parallax, carrossel de depoimentos e FAQ animado.
 
 ### 🔧 [Sistema Hidrauldiesel](https://github.com/manuumaiadev/sistema-hidrauldiesel)
-Sistema web de gestão para oficina mecânica — ordens de serviço, cadastro de clientes, controle de estoque, serviços e comissionamento, com integração ao Bling ERP. Em desenvolvimento e finalização.
+Sistema web de gestão para oficina mecânica com ordens de serviço, cadastro
+de clientes, controle de estoque e integração ao Bling ERP. Em desenvolvimento.
 
 ### 🌐 [Site Hidrauldiesel](https://github.com/manuumaiadev/sitehidrauldiesel)
-Site institucional para empresa mecânica, desenvolvido com HTML e CSS responsivo. Em fase de finalização para publicação.
+Site institucional para empresa mecânica, desenvolvido com HTML e CSS
+responsivo. Em fase de finalização.
 
 ### 🦷 [Site Renova Odontologia](https://github.com/manuumaiadev/site-renovaodonto)
-Site desenvolvido para clínica odontológica — HTML, CSS e JavaScript. Design moderno com identidade visual da marca, responsivo e focado na experiência do paciente.
+Site para clínica odontológica com design moderno, responsivo e focado na
+experiência do paciente.
 
 ### 🐍 [Loja de Produtos Tech](https://github.com/manuumaiadev/loja_produtos_tech)
-Sistema em Python com cadastro de clientes, vendedores e produtos, controle de estoque e registro de vendas.
+Sistema em Python com cadastro de clientes, vendedores, produtos, controle
+de estoque e registro de vendas.
 
 ### ⛵ [Loja de Iates](https://github.com/manuumaiadev/lojaDeIates)
-Site de apresentação e venda de iates com layout moderno em HTML e CSS. Projeto de avaliação da disciplina Front-end I.
+Site de apresentação e venda de iates com layout moderno em HTML e CSS.
 
 ### 🗺️ [Jampa 360](https://github.com/manuumaiadev/jampa360)
-Site turístico da cidade de João Pessoa (PB) — projeto colaborativo desenvolvido durante o curso.
+Site turístico de João Pessoa, projeto colaborativo desenvolvido durante o curso.
 
 ### ✅ [Gerenciador de Tarefas](https://github.com/manuumaiadev/gerenciador-de-tarefas)
-Aplicação de gerenciamento de tarefas desenvolvida em Java na disciplina de Linguagens de Programação I.
+Aplicação de gerenciamento de tarefas desenvolvida em Java.
 
 ---
 
@@ -78,7 +88,9 @@ Aplicação de gerenciamento de tarefas desenvolvida em Java na disciplina de Li
 
 - 💼 Analista de processos e sistemas na **Hidrauldiesel**
 - 📚 Estudando **Node.js** e **Frameworks front-end**
+- 📱 Desenvolvendo app mobile com **React Native e Firebase**
 - 🛠️ Finalizando site e sistema ERP da Hidrauldiesel
+- 🚀 Portfólio online: [manuumaiadev/portfolio](https://github.com/manuumaiadev/portfolio)
 - 🎯 Buscando minha primeira vaga como **desenvolvedora júnior**
 
 ---
