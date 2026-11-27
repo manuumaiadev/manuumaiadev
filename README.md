@@ -1,7 +1,7 @@
 <h1 align="center">Olá, sou a Manuella! 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedora Front-End</b> · Curitiba, PR · Inglês avançado
+  <b>Desenvolvedora Full-Stack</b> · Curitiba, PR · Inglês avançado
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedora front-end focada em criar interfaces que fazem sentido para quem usa, não só para quem constrói. Trabalho com HTML, CSS, JavaScript, React e Python, e tenho experiência real desenvolvendo um sistema ERP e um site institucional do zero, em produção, para uma empresa de verdade.
+Sou desenvolvedora Full-Stack focada em criar interfaces que fazem sentido para quem usa, não só para quem constrói. Trabalho com HTML, CSS, JavaScript, React e Python, e tenho experiência real desenvolvendo um sistema ERP e um site institucional do zero, em produção, para uma empresa de verdade.
 
 Mas minha trajetória não começou no código. Antes de entrar para a tecnologia, passei por gestão financeira, administração, marketing digital e atendimento ao público. Aprendi a entender pessoas, mapear processos e 
 pensar em soluções antes de partir para a execução, e isso tudo eu trago comigo quando escrevo código.
